@@ -60,115 +60,336 @@ footer{padding:25px 0;display:flex;justify-content:space-between;gap:20px;color:
       <p>I’m Mohamed Fazil N. I photograph the energy of a room, the character of a person, and the little details that turn a moment into a memory.</p>
       <div class="actions"><a class="btn primary" href="#contact">Book a shoot <span>↗</span></a><a class="btn" href="#work">Explore selected work <span>↓</span></a></div>
     </div>
-    <div class="hero-image"><img src="images/hero.jpg" alt="A woman in a green and gold saree resting her chin on her hand by a palace window" style="object-position:72% center"><div class="image-note">Selected moments · 2026</div></div>
+    <div class="hero-image"><img src="images/hero.jpg" alt="A lively group performance photographed on stage"><div class="image-note">Selected moments · 2026</div></div>
   </section>
-  <div class="ticker">Portraits <span>✳</span> Fashion <span>✳</span> Editorial <span>✳</span> Nature <span>✳</span> Sky &amp; moon <span>✳</span> Visual storytelling <span>✳</span> Portraits</div>
+  <div class="ticker">Portraits <span>✳</span> Events <span>✳</span> Fashion <span>✳</span> Campus life <span>✳</span> Nature <span>✳</span> Visual storytelling <span>✳</span> Portraits</div>
 
   <section id="work"><div class="wrap">
-    <div class="section-top"><div><div class="eyebrow">01 / The portfolio</div><h2>People, light<br>& everything between.</h2></div><p>A growing collection of portraits, palace light, birds, skies, and quiet moments. Every frame begins with paying attention.</p></div>
+    <div class="section-top"><div><div class="eyebrow">01 / The portfolio</div><h2>People, light<br>& everything between.</h2></div><p>A growing collection of performances, personalities, creative looks, and quiet moments. Every frame begins with paying attention.</p></div>
     <div class="filters" role="group" aria-label="Filter photographs">
-      <button class="filter active" data-filter="all">All work</button><button class="filter" data-filter="portraits">Portraits</button><button class="filter" data-filter="fashion">Fashion</button><button class="filter" data-filter="editorial">Editorial</button><button class="filter" data-filter="nature">Nature &amp; sky</button>
+      <button class="filter active" data-filter="all">All work</button><button class="filter" data-filter="events">Events</button><button class="filter" data-filter="portraits">Portraits</button><button class="filter" data-filter="fashion">Fashion</button><button class="filter" data-filter="editorial">Editorial</button><button class="filter" data-filter="nature">Nature</button><button class="filter" data-filter="sky">Sky &amp; moon</button>
     </div>
     <div class="gallery">
-      <article class="work-card wide" data-category="fashion">
-        <button class="photo-button" type="button" aria-label="View Palace Light larger" onclick="openLightbox(this)">
-          <img src="images/work-01.jpg" alt="Palace Light — fashion photograph" loading="lazy">
+      <article class="work-card wide" data-category="events">
+        <button class="photo-button" type="button" aria-label="View The Stage, Alive larger" onclick="openLightbox(this)">
+          <img src="images/hero.jpg" alt="The Stage, Alive — events photograph" loading="lazy">
           <span class="expand">↗</span>
         </button>
-        <div class="card-meta"><span>FASHION</span><span>MFN / 01</span></div>
+        <div class="card-meta"><span>EVENTS</span><span>MFN / 01</span></div>
+        <h3>The Stage, Alive</h3>
+        <p>A frame from a night full of movement, colour, and celebration.</p>
+      </article>
+
+      <article class="work-card wide" data-category="events">
+        <button class="photo-button" type="button" aria-label="View Between the Beats larger" onclick="openLightbox(this)">
+          <img src="images/event-02.jpg" alt="Between the Beats — events photograph" loading="lazy">
+          <span class="expand">↗</span>
+        </button>
+        <div class="card-meta"><span>EVENTS</span><span>MFN / 02</span></div>
+        <h3>Between the Beats</h3>
+        <p>Unscripted energy, caught in the middle of the moment.</p>
+      </article>
+
+      <article class="work-card portrait" data-category="editorial">
+        <button class="photo-button" type="button" aria-label="View A Little Theatre of Shadows larger" onclick="openLightbox(this)">
+          <img src="images/event-03.jpg" alt="A Little Theatre of Shadows — editorial photograph" loading="lazy">
+          <span class="expand">↗</span>
+        </button>
+        <div class="card-meta"><span>EDITORIAL</span><span>MFN / 03</span></div>
+        <h3>A Little Theatre of Shadows</h3>
+        <p>Character, costume, and theatrical light.</p>
+      </article>
+
+      <article class="work-card portrait" data-category="fashion">
+        <button class="photo-button" type="button" aria-label="View In Violet Light larger" onclick="openLightbox(this)">
+          <img src="images/event-04.jpg" alt="In Violet Light — fashion photograph" loading="lazy">
+          <span class="expand">↗</span>
+        </button>
+        <div class="card-meta"><span>FASHION</span><span>MFN / 04</span></div>
+        <h3>In Violet Light</h3>
+        <p>Stage fashion shaped by colour and presence.</p>
+      </article>
+
+      <article class="work-card portrait" data-category="fashion">
+        <button class="photo-button" type="button" aria-label="View Gold Against the Spotlight larger" onclick="openLightbox(this)">
+          <img src="images/event-05.jpg" alt="Gold Against the Spotlight — fashion photograph" loading="lazy">
+          <span class="expand">↗</span>
+        </button>
+        <div class="card-meta"><span>FASHION</span><span>MFN / 05</span></div>
+        <h3>Gold Against the Spotlight</h3>
+        <p>A second look at performance, styling, and warm stage tones.</p>
+      </article>
+
+      <article class="work-card wide" data-category="events">
+        <button class="photo-button" type="button" aria-label="View The People Behind the Event larger" onclick="openLightbox(this)">
+          <img src="images/event-06.jpg" alt="The People Behind the Event — events photograph" loading="lazy">
+          <span class="expand">↗</span>
+        </button>
+        <div class="card-meta"><span>EVENTS</span><span>MFN / 06</span></div>
+        <h3>The People Behind the Event</h3>
+        <p>A collective portrait celebrating the people who made it happen.</p>
+      </article>
+
+      <article class="work-card portrait" data-category="events">
+        <button class="photo-button" type="button" aria-label="View A Voice in the Room larger" onclick="openLightbox(this)">
+          <img src="images/event-07.jpg" alt="A Voice in the Room — events photograph" loading="lazy">
+          <span class="expand">↗</span>
+        </button>
+        <div class="card-meta"><span>EVENTS</span><span>MFN / 07</span></div>
+        <h3>A Voice in the Room</h3>
+        <p>A quiet moment of focus during a campus event.</p>
+      </article>
+
+      <article class="work-card portrait" data-category="portraits">
+        <button class="photo-button" type="button" aria-label="View A Study in Warm Light larger" onclick="openLightbox(this)">
+          <img src="images/event-08.jpg" alt="A Study in Warm Light — portraits photograph" loading="lazy">
+          <span class="expand">↗</span>
+        </button>
+        <div class="card-meta"><span>PORTRAITS</span><span>MFN / 08</span></div>
+        <h3>A Study in Warm Light</h3>
+        <p>A low-key portrait where shadow becomes part of the story.</p>
+      </article>
+
+      <article class="work-card portrait" data-category="portraits">
+        <button class="photo-button" type="button" aria-label="View A Gesture in Pink larger" onclick="openLightbox(this)">
+          <img src="images/event-09.jpg" alt="A Gesture in Pink — portraits photograph" loading="lazy">
+          <span class="expand">↗</span>
+        </button>
+        <div class="card-meta"><span>PORTRAITS</span><span>MFN / 09</span></div>
+        <h3>A Gesture in Pink</h3>
+        <p>Movement and expression in a simple, candid portrait.</p>
+      </article>
+
+      <article class="work-card portrait" data-category="nature">
+        <button class="photo-button" type="button" aria-label="View Stillness, in White larger" onclick="openLightbox(this)">
+          <img src="images/event-10.jpg" alt="Stillness, in White — nature photograph" loading="lazy">
+          <span class="expand">↗</span>
+        </button>
+        <div class="card-meta"><span>NATURE</span><span>MFN / 10</span></div>
+        <h3>Stillness, in White</h3>
+        <p>A quiet pause, framed against a soft green background.</p>
+      </article>
+
+      <article class="work-card wide" data-category="fashion">
+        <button class="photo-button" type="button" aria-label="View Palace Light larger" onclick="openLightbox(this)">
+          <img src="images/palace-light.jpg" alt="Palace Light — fashion photograph" loading="lazy">
+          <span class="expand">↗</span>
+        </button>
+        <div class="card-meta"><span>FASHION</span><span>MFN / 11</span></div>
         <h3>Palace Light</h3>
         <p>A saree against carved lotus pillars and late-afternoon shade.</p>
       </article>
 
-      <article class="work-card wide" data-category="editorial">
-        <button class="photo-button" type="button" aria-label="View Gold on Old Stone larger" onclick="openLightbox(this)">
-          <img src="images/work-02.jpg" alt="Gold on Old Stone — editorial photograph" loading="lazy">
-          <span class="expand">↗</span>
-        </button>
-        <div class="card-meta"><span>EDITORIAL</span><span>MFN / 02</span></div>
-        <h3>Gold on Old Stone</h3>
-        <p>Yellow silk resting against warm fort stone.</p>
-      </article>
-
       <article class="work-card portrait" data-category="fashion">
         <button class="photo-button" type="button" aria-label="View Beside the Pillar larger" onclick="openLightbox(this)">
-          <img src="images/work-03.jpg" alt="Beside the Pillar — fashion photograph" loading="lazy">
+          <img src="images/beside-the-pillar.jpg" alt="Beside the Pillar — fashion photograph" loading="lazy">
           <span class="expand">↗</span>
         </button>
-        <div class="card-meta"><span>FASHION</span><span>MFN / 03</span></div>
+        <div class="card-meta"><span>FASHION</span><span>MFN / 12</span></div>
         <h3>Beside the Pillar</h3>
         <p>A quiet, turned-away pose in soft palace light.</p>
       </article>
 
-      <article class="work-card portrait" data-category="portraits">
-        <button class="photo-button" type="button" aria-label="View Against the Red Wall larger" onclick="openLightbox(this)">
-          <img src="images/work-04.jpg" alt="Against the Red Wall — portraits photograph" loading="lazy">
+      <article class="work-card wide" data-category="editorial">
+        <button class="photo-button" type="button" aria-label="View Gold on Old Stone larger" onclick="openLightbox(this)">
+          <img src="images/gold-on-old-stone.jpg" alt="Gold on Old Stone — editorial photograph" loading="lazy">
           <span class="expand">↗</span>
         </button>
-        <div class="card-meta"><span>PORTRAITS</span><span>MFN / 04</span></div>
+        <div class="card-meta"><span>EDITORIAL</span><span>MFN / 13</span></div>
+        <h3>Gold on Old Stone</h3>
+        <p>Yellow silk resting against warm fort stone.</p>
+      </article>
+
+      <article class="work-card wide" data-category="editorial">
+        <button class="photo-button" type="button" aria-label="View Window Light larger" onclick="openLightbox(this)">
+          <img src="images/window-light.jpg" alt="Window Light — editorial photograph" loading="lazy">
+          <span class="expand">↗</span>
+        </button>
+        <div class="card-meta"><span>EDITORIAL</span><span>MFN / 14</span></div>
+        <h3>Window Light</h3>
+        <p>Soft side light, a red wall, and a long look outside.</p>
+      </article>
+
+      <article class="work-card portrait" data-category="editorial">
+        <button class="photo-button" type="button" aria-label="View The Doorway larger" onclick="openLightbox(this)">
+          <img src="images/the-doorway.jpg" alt="The Doorway — editorial photograph" loading="lazy">
+          <span class="expand">↗</span>
+        </button>
+        <div class="card-meta"><span>EDITORIAL</span><span>MFN / 15</span></div>
+        <h3>The Doorway</h3>
+        <p>A figure framed by old doors and a glow from the far end.</p>
+      </article>
+
+      <article class="work-card wide" data-category="editorial">
+        <button class="photo-button" type="button" aria-label="View Rows of Coracles larger" onclick="openLightbox(this)">
+          <img src="images/coracle-baskets.jpg" alt="Rows of Coracles — editorial photograph" loading="lazy">
+          <span class="expand">↗</span>
+        </button>
+        <div class="card-meta"><span>EDITORIAL</span><span>MFN / 16</span></div>
+        <h3>Rows of Coracles</h3>
+        <p>Everyday river life, lined up like a pattern.</p>
+      </article>
+
+      <article class="work-card wide" data-category="fashion">
+        <button class="photo-button" type="button" aria-label="View Garden Bench larger" onclick="openLightbox(this)">
+          <img src="images/garden-bench.jpg" alt="Garden Bench — fashion photograph" loading="lazy">
+          <span class="expand">↗</span>
+        </button>
+        <div class="card-meta"><span>FASHION</span><span>MFN / 17</span></div>
+        <h3>Garden Bench</h3>
+        <p>Yellow and green against clipped hedges and fort stone.</p>
+      </article>
+
+      <article class="work-card portrait" data-category="portraits">
+        <button class="photo-button" type="button" aria-label="View Against the Red Wall larger" onclick="openLightbox(this)">
+          <img src="images/red-wall.jpg" alt="Against the Red Wall — portraits photograph" loading="lazy">
+          <span class="expand">↗</span>
+        </button>
+        <div class="card-meta"><span>PORTRAITS</span><span>MFN / 18</span></div>
         <h3>Against the Red Wall</h3>
         <p>Shadow and colour doing most of the talking.</p>
       </article>
 
       <article class="work-card portrait" data-category="portraits">
         <button class="photo-button" type="button" aria-label="View Warm Wall, Steady Gaze larger" onclick="openLightbox(this)">
-          <img src="images/work-05.jpg" alt="Warm Wall, Steady Gaze — portraits photograph" loading="lazy">
+          <img src="images/warm-wall.jpg" alt="Warm Wall, Steady Gaze — portraits photograph" loading="lazy">
           <span class="expand">↗</span>
         </button>
-        <div class="card-meta"><span>PORTRAITS</span><span>MFN / 05</span></div>
+        <div class="card-meta"><span>PORTRAITS</span><span>MFN / 19</span></div>
         <h3>Warm Wall, Steady Gaze</h3>
         <p>A close portrait with nothing extra in the frame.</p>
       </article>
 
-      <article class="work-card wide" data-category="nature">
-        <button class="photo-button" type="button" aria-label="View The Last Gold Hour larger" onclick="openLightbox(this)">
-          <img src="images/work-06.jpg" alt="The Last Gold Hour — nature & sky photograph" loading="lazy">
+      <article class="work-card portrait" data-category="portraits">
+        <button class="photo-button" type="button" aria-label="View Blue Window, Red Wall larger" onclick="openLightbox(this)">
+          <img src="images/blue-window.jpg" alt="Blue Window, Red Wall — portraits photograph" loading="lazy">
           <span class="expand">↗</span>
         </button>
-        <div class="card-meta"><span>NATURE & SKY</span><span>MFN / 06</span></div>
-        <h3>The Last Gold Hour</h3>
-        <p>Figures in silhouette as the day runs out of light.</p>
+        <div class="card-meta"><span>PORTRAITS</span><span>MFN / 20</span></div>
+        <h3>Blue Window, Red Wall</h3>
+        <p>Colour contrast and a hand through the hair.</p>
+      </article>
+
+      <article class="work-card portrait" data-category="portraits">
+        <button class="photo-button" type="button" aria-label="View Light Through the Gate larger" onclick="openLightbox(this)">
+          <img src="images/iron-gate.jpg" alt="Light Through the Gate — portraits photograph" loading="lazy">
+          <span class="expand">↗</span>
+        </button>
+        <div class="card-meta"><span>PORTRAITS</span><span>MFN / 21</span></div>
+        <h3>Light Through the Gate</h3>
+        <p>Warm evening light and a glance over the shoulder.</p>
       </article>
 
       <article class="work-card portrait" data-category="nature">
         <button class="photo-button" type="button" aria-label="View Watching the Blue larger" onclick="openLightbox(this)">
-          <img src="images/work-07.jpg" alt="Watching the Blue — nature & sky photograph" loading="lazy">
+          <img src="images/kite.jpg" alt="Watching the Blue — nature photograph" loading="lazy">
           <span class="expand">↗</span>
         </button>
-        <div class="card-meta"><span>NATURE & SKY</span><span>MFN / 07</span></div>
+        <div class="card-meta"><span>NATURE</span><span>MFN / 22</span></div>
         <h3>Watching the Blue</h3>
         <p>A black kite on its perch against a clean sky.</p>
       </article>
 
       <article class="work-card portrait" data-category="nature">
-        <button class="photo-button" type="button" aria-label="View Four at Dusk larger" onclick="openLightbox(this)">
-          <img src="images/work-08.jpg" alt="Four at Dusk — nature & sky photograph" loading="lazy">
+        <button class="photo-button" type="button" aria-label="View The Egret larger" onclick="openLightbox(this)">
+          <img src="images/egret.jpg" alt="The Egret — nature photograph" loading="lazy">
           <span class="expand">↗</span>
         </button>
-        <div class="card-meta"><span>NATURE & SKY</span><span>MFN / 08</span></div>
+        <div class="card-meta"><span>NATURE</span><span>MFN / 23</span></div>
+        <h3>The Egret</h3>
+        <p>Stillness and soft green behind a white bird.</p>
+      </article>
+
+      <article class="work-card portrait" data-category="nature">
+        <button class="photo-button" type="button" aria-label="View The Darter larger" onclick="openLightbox(this)">
+          <img src="images/darter.jpg" alt="The Darter — nature photograph" loading="lazy">
+          <span class="expand">↗</span>
+        </button>
+        <div class="card-meta"><span>NATURE</span><span>MFN / 24</span></div>
+        <h3>The Darter</h3>
+        <p>A waterbird holding a pose on a rusted rail.</p>
+      </article>
+
+      <article class="work-card portrait" data-category="nature">
+        <button class="photo-button" type="button" aria-label="View A Small Snack larger" onclick="openLightbox(this)">
+          <img src="images/monkey.jpg" alt="A Small Snack — nature photograph" loading="lazy">
+          <span class="expand">↗</span>
+        </button>
+        <div class="card-meta"><span>NATURE</span><span>MFN / 25</span></div>
+        <h3>A Small Snack</h3>
+        <p>A macaque with its orange prize, unbothered.</p>
+      </article>
+
+      <article class="work-card wide" data-category="nature">
+        <button class="photo-button" type="button" aria-label="View Rose, in Green larger" onclick="openLightbox(this)">
+          <img src="images/rose.jpg" alt="Rose, in Green — nature photograph" loading="lazy">
+          <span class="expand">↗</span>
+        </button>
+        <div class="card-meta"><span>NATURE</span><span>MFN / 26</span></div>
+        <h3>Rose, in Green</h3>
+        <p>A single bloom against deep leaf green.</p>
+      </article>
+
+      <article class="work-card wide" data-category="sky">
+        <button class="photo-button" type="button" aria-label="View The Last Gold Hour larger" onclick="openLightbox(this)">
+          <img src="images/last-gold-hour.jpg" alt="The Last Gold Hour — sky & moon photograph" loading="lazy">
+          <span class="expand">↗</span>
+        </button>
+        <div class="card-meta"><span>SKY & MOON</span><span>MFN / 27</span></div>
+        <h3>The Last Gold Hour</h3>
+        <p>Figures in silhouette as the day runs out of light.</p>
+      </article>
+
+      <article class="work-card portrait" data-category="sky">
+        <button class="photo-button" type="button" aria-label="View Four at Dusk larger" onclick="openLightbox(this)">
+          <img src="images/four-at-dusk.jpg" alt="Four at Dusk — sky & moon photograph" loading="lazy">
+          <span class="expand">↗</span>
+        </button>
+        <div class="card-meta"><span>SKY & MOON</span><span>MFN / 28</span></div>
         <h3>Four at Dusk</h3>
         <p>Crows lined up against the last of the sun.</p>
       </article>
 
-      <article class="work-card portrait" data-category="nature">
-        <button class="photo-button" type="button" aria-label="View Full Moon larger" onclick="openLightbox(this)">
-          <img src="images/work-09.jpg" alt="Full Moon — nature & sky photograph" loading="lazy">
+      <article class="work-card portrait" data-category="sky">
+        <button class="photo-button" type="button" aria-label="View Red Sun larger" onclick="openLightbox(this)">
+          <img src="images/red-sun.jpg" alt="Red Sun — sky & moon photograph" loading="lazy">
           <span class="expand">↗</span>
         </button>
-        <div class="card-meta"><span>NATURE & SKY</span><span>MFN / 09</span></div>
+        <div class="card-meta"><span>SKY & MOON</span><span>MFN / 29</span></div>
+        <h3>Red Sun</h3>
+        <p>The sun, low and dark orange through the haze.</p>
+      </article>
+
+      <article class="work-card wide" data-category="sky">
+        <button class="photo-button" type="button" aria-label="View After the Sun larger" onclick="openLightbox(this)">
+          <img src="images/pink-sky.jpg" alt="After the Sun — sky & moon photograph" loading="lazy">
+          <span class="expand">↗</span>
+        </button>
+        <div class="card-meta"><span>SKY & MOON</span><span>MFN / 30</span></div>
+        <h3>After the Sun</h3>
+        <p>Streaked pink cloud over the rooftops.</p>
+      </article>
+
+      <article class="work-card portrait" data-category="sky">
+        <button class="photo-button" type="button" aria-label="View Full Moon larger" onclick="openLightbox(this)">
+          <img src="images/full-moon.jpg" alt="Full Moon — sky & moon photograph" loading="lazy">
+          <span class="expand">↗</span>
+        </button>
+        <div class="card-meta"><span>SKY & MOON</span><span>MFN / 31</span></div>
         <h3>Full Moon</h3>
         <p>The moon, kept simple and sharp.</p>
       </article>
 
-      <article class="work-card portrait" data-category="nature">
-        <button class="photo-button" type="button" aria-label="View The Egret larger" onclick="openLightbox(this)">
-          <img src="images/work-10.jpg" alt="The Egret — nature & sky photograph" loading="lazy">
+      <article class="work-card portrait" data-category="sky">
+        <button class="photo-button" type="button" aria-label="View Moon with a Halo larger" onclick="openLightbox(this)">
+          <img src="images/moon-halo.jpg" alt="Moon with a Halo — sky & moon photograph" loading="lazy">
           <span class="expand">↗</span>
         </button>
-        <div class="card-meta"><span>NATURE & SKY</span><span>MFN / 10</span></div>
-        <h3>The Egret</h3>
-        <p>Stillness and soft green behind a white bird.</p>
-      </article></div>
+        <div class="card-meta"><span>SKY & MOON</span><span>MFN / 32</span></div>
+        <h3>Moon with a Halo</h3>
+        <p>A ring of colour around a hazy full moon.</p>
+      </article>
+    </div>
   </div></section>
 
   <section class="about" id="about"><div class="wrap about-grid">
