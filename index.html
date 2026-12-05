@@ -48,6 +48,12 @@ footer{padding:25px 0;display:flex;justify-content:space-between;gap:20px;color:
 @media(max-width:520px){.wrap{width:calc(100% - 28px)}.brand{font-size:.68rem;letter-spacing:.1em}.navlinks{gap:11px}.navlinks a:nth-child(2){display:none}.hero{padding-top:112px}.hero-image{height:340px}.work-card,.work-card.wide{grid-column:span 12}.photo-button,.work-card.wide .photo-button,.work-card:nth-child(3n) .photo-button{height:auto;aspect-ratio:4/3}.work-card:nth-child(3),.work-card:nth-child(4),.work-card:nth-child(5),.work-card:nth-child(7),.work-card:nth-child(8),.work-card:nth-child(9),.work-card:nth-child(10){grid-column:span 6}.work-card:nth-child(3) .photo-button,.work-card:nth-child(4) .photo-button,.work-card:nth-child(5) .photo-button,.work-card:nth-child(7) .photo-button,.work-card:nth-child(8) .photo-button,.work-card:nth-child(9) .photo-button,.work-card:nth-child(10) .photo-button{aspect-ratio:3/4;height:auto}.work-card h3{font-size:1.35rem}.services-grid{grid-template-columns:1fr}.service{min-height:0}.quote-band{padding:65px 0}footer{display:block}footer span{display:block;margin:6px 0}.contact-panel{padding:27px 22px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 .brand-mark{height:30px;width:auto;display:block;overflow:visible}.brand-mark .w{fill:var(--ink)}.brand-mark .d{fill:var(--accent)}.brand:hover .d{fill:var(--ink)}.brand .d{transition:fill .2s}@media(max-width:700px){.brand-mark{height:25px}}
+
+.more-frames{margin-top:80px;padding-top:50px;border-top:1px solid var(--line)}.more-top{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:28px}.more-top h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,3.2vw,3rem);letter-spacing:-.045em;line-height:1;margin:12px 0 0}.more-top p{max-width:330px;color:var(--muted);font-size:.86rem;margin:0}.more-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}.more-thumb{position:relative;padding:0;border:0;background:#24241f;height:220px;overflow:hidden;cursor:pointer;display:block}.more-thumb img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.88);transition:transform .6s cubic-bezier(.2,.7,.2,1),filter .4s}.more-thumb:hover img{transform:scale(1.05);filter:saturate(1.05)}.more-count{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#11110fb3;color:var(--ink);font-family:var(--serif);font-size:2.2rem;line-height:1}.more-count small{font-family:Arial,Helvetica,sans-serif;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-top:8px}.more-btn{margin-top:26px;cursor:pointer}
+.mg-modal{position:fixed;inset:0;z-index:15;background:var(--bg);overflow-y:auto;overscroll-behavior:contain}.mg-modal[hidden]{display:none}.mg-bar{position:sticky;top:0;z-index:2;background:#11110ff2;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}.mg-bar-in{display:flex;align-items:center;gap:26px;padding:16px 0}.mg-title h2{font-family:var(--serif);font-weight:400;font-size:1.7rem;letter-spacing:-.04em;margin:4px 0 0;line-height:1}.mg-chips{display:flex;gap:8px;flex-wrap:wrap;flex:1}.mg-chip{background:transparent;border:1px solid var(--line);color:var(--muted);padding:9px 14px;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}.mg-chip span{color:var(--accent);margin-left:4px}.mg-chip:hover{background:var(--accent);border-color:var(--accent);color:#17140f}.mg-chip:hover span{color:#17140f}.mg-close{border:1px solid #aaa;background:#111;color:#fff;width:44px;height:44px;font-size:1.5rem;cursor:pointer;flex:none}.mg-body{padding:34px 0 80px}.mg-group{padding:0;margin-bottom:64px;scroll-margin-top:110px}.mg-head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:20px}.mg-head h3{font-family:var(--serif);font-weight:400;font-size:2rem;letter-spacing:-.04em;margin:0}.mg-head span{color:var(--accent);font-size:.66rem;letter-spacing:.17em;text-transform:uppercase}.mg-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:300px;grid-auto-flow:dense;gap:14px}.mg-item{position:relative;display:block;width:100%;height:100%;padding:0;border:0;background:#24241f;cursor:zoom-in;overflow:hidden}.mg-item.wide{grid-column:span 2}.mg-item img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.88);transition:transform .6s cubic-bezier(.2,.7,.2,1),filter .4s}.mg-item:hover img{transform:scale(1.03);filter:saturate(1.05)}.mg-cap{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 12px;background:linear-gradient(transparent,#000a);color:#fff;font-family:var(--serif);font-size:1.05rem;text-align:left;opacity:0;transition:.25s}.mg-item:hover .mg-cap,.mg-item:focus-visible .mg-cap{opacity:1}
+@media(max-width:800px){.more-top{display:block}.more-top p{margin-top:14px}.more-strip{grid-template-columns:repeat(3,1fr)}.more-thumb{height:170px}.mg-bar-in{flex-wrap:wrap;gap:12px}.mg-title{order:1;flex:1}.mg-close{order:2}.mg-chips{order:3;flex-basis:100%;flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px}.mg-chip{white-space:nowrap}.mg-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:210px;gap:10px}.mg-group{scroll-margin-top:150px}.more-frames{margin-top:60px}}
+@media(max-width:1000px) and (min-width:801px){.mg-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:520px){.mg-grid{grid-auto-rows:170px}.more-thumb{height:130px}.more-count{font-size:1.6rem}}
 </style>
 </head>
 <body>
@@ -67,7 +73,7 @@ footer{padding:25px 0;display:flex;justify-content:space-between;gap:20px;color:
   <section id="work"><div class="wrap">
     <div class="section-top"><div><div class="eyebrow">01 / The portfolio</div><h2>People, light<br>& everything between.</h2></div><p>A growing collection of performances, personalities, creative looks, and quiet moments. Every frame begins with paying attention.</p></div>
     <div class="filters" role="group" aria-label="Filter photographs">
-      <button class="filter active" data-filter="all">All work</button><button class="filter" data-filter="events">Events</button><button class="filter" data-filter="portraits">Portraits</button><button class="filter" data-filter="fashion">Fashion</button><button class="filter" data-filter="editorial">Editorial</button><button class="filter" data-filter="nature">Nature</button><button class="filter" data-filter="sky">Sky &amp; moon</button>
+      <button class="filter active" data-filter="all">All work</button><button class="filter" data-filter="events">Events</button><button class="filter" data-filter="portraits">Portraits</button><button class="filter" data-filter="fashion">Fashion</button><button class="filter" data-filter="editorial">Editorial</button><button class="filter" data-filter="nature">Nature</button>
     </div>
     <div class="gallery">
       <article class="work-card wide" data-category="events">
@@ -169,226 +175,12 @@ footer{padding:25px 0;display:flex;justify-content:space-between;gap:20px;color:
         <h3>Stillness, in White</h3>
         <p>A quiet pause, framed against a soft green background.</p>
       </article>
-
-      <article class="work-card wide" data-category="fashion">
-        <button class="photo-button" type="button" aria-label="View Palace Light larger" onclick="openLightbox(this)">
-          <img src="images/palace-light.jpg" alt="Palace Light — fashion photograph" loading="lazy">
-          <span class="expand">↗</span>
-        </button>
-        <div class="card-meta"><span>FASHION</span><span>MFN / 11</span></div>
-        <h3>Palace Light</h3>
-        <p>A saree against carved lotus pillars and late-afternoon shade.</p>
-      </article>
-
-      <article class="work-card portrait" data-category="fashion">
-        <button class="photo-button" type="button" aria-label="View Beside the Pillar larger" onclick="openLightbox(this)">
-          <img src="images/beside-the-pillar.jpg" alt="Beside the Pillar — fashion photograph" loading="lazy">
-          <span class="expand">↗</span>
-        </button>
-        <div class="card-meta"><span>FASHION</span><span>MFN / 12</span></div>
-        <h3>Beside the Pillar</h3>
-        <p>A quiet, turned-away pose in soft palace light.</p>
-      </article>
-
-      <article class="work-card wide" data-category="editorial">
-        <button class="photo-button" type="button" aria-label="View Gold on Old Stone larger" onclick="openLightbox(this)">
-          <img src="images/gold-on-old-stone.jpg" alt="Gold on Old Stone — editorial photograph" loading="lazy">
-          <span class="expand">↗</span>
-        </button>
-        <div class="card-meta"><span>EDITORIAL</span><span>MFN / 13</span></div>
-        <h3>Gold on Old Stone</h3>
-        <p>Yellow silk resting against warm fort stone.</p>
-      </article>
-
-      <article class="work-card wide" data-category="editorial">
-        <button class="photo-button" type="button" aria-label="View Window Light larger" onclick="openLightbox(this)">
-          <img src="images/window-light.jpg" alt="Window Light — editorial photograph" loading="lazy">
-          <span class="expand">↗</span>
-        </button>
-        <div class="card-meta"><span>EDITORIAL</span><span>MFN / 14</span></div>
-        <h3>Window Light</h3>
-        <p>Soft side light, a red wall, and a long look outside.</p>
-      </article>
-
-      <article class="work-card portrait" data-category="editorial">
-        <button class="photo-button" type="button" aria-label="View The Doorway larger" onclick="openLightbox(this)">
-          <img src="images/the-doorway.jpg" alt="The Doorway — editorial photograph" loading="lazy">
-          <span class="expand">↗</span>
-        </button>
-        <div class="card-meta"><span>EDITORIAL</span><span>MFN / 15</span></div>
-        <h3>The Doorway</h3>
-        <p>A figure framed by old doors and a glow from the far end.</p>
-      </article>
-
-      <article class="work-card wide" data-category="editorial">
-        <button class="photo-button" type="button" aria-label="View Rows of Coracles larger" onclick="openLightbox(this)">
-          <img src="images/coracle-baskets.jpg" alt="Rows of Coracles — editorial photograph" loading="lazy">
-          <span class="expand">↗</span>
-        </button>
-        <div class="card-meta"><span>EDITORIAL</span><span>MFN / 16</span></div>
-        <h3>Rows of Coracles</h3>
-        <p>Everyday river life, lined up like a pattern.</p>
-      </article>
-
-      <article class="work-card wide" data-category="fashion">
-        <button class="photo-button" type="button" aria-label="View Garden Bench larger" onclick="openLightbox(this)">
-          <img src="images/garden-bench.jpg" alt="Garden Bench — fashion photograph" loading="lazy">
-          <span class="expand">↗</span>
-        </button>
-        <div class="card-meta"><span>FASHION</span><span>MFN / 17</span></div>
-        <h3>Garden Bench</h3>
-        <p>Yellow and green against clipped hedges and fort stone.</p>
-      </article>
-
-      <article class="work-card portrait" data-category="portraits">
-        <button class="photo-button" type="button" aria-label="View Against the Red Wall larger" onclick="openLightbox(this)">
-          <img src="images/red-wall.jpg" alt="Against the Red Wall — portraits photograph" loading="lazy">
-          <span class="expand">↗</span>
-        </button>
-        <div class="card-meta"><span>PORTRAITS</span><span>MFN / 18</span></div>
-        <h3>Against the Red Wall</h3>
-        <p>Shadow and colour doing most of the talking.</p>
-      </article>
-
-      <article class="work-card portrait" data-category="portraits">
-        <button class="photo-button" type="button" aria-label="View Warm Wall, Steady Gaze larger" onclick="openLightbox(this)">
-          <img src="images/warm-wall.jpg" alt="Warm Wall, Steady Gaze — portraits photograph" loading="lazy">
-          <span class="expand">↗</span>
-        </button>
-        <div class="card-meta"><span>PORTRAITS</span><span>MFN / 19</span></div>
-        <h3>Warm Wall, Steady Gaze</h3>
-        <p>A close portrait with nothing extra in the frame.</p>
-      </article>
-
-      <article class="work-card portrait" data-category="portraits">
-        <button class="photo-button" type="button" aria-label="View Blue Window, Red Wall larger" onclick="openLightbox(this)">
-          <img src="images/blue-window.jpg" alt="Blue Window, Red Wall — portraits photograph" loading="lazy">
-          <span class="expand">↗</span>
-        </button>
-        <div class="card-meta"><span>PORTRAITS</span><span>MFN / 20</span></div>
-        <h3>Blue Window, Red Wall</h3>
-        <p>Colour contrast and a hand through the hair.</p>
-      </article>
-
-      <article class="work-card portrait" data-category="portraits">
-        <button class="photo-button" type="button" aria-label="View Light Through the Gate larger" onclick="openLightbox(this)">
-          <img src="images/iron-gate.jpg" alt="Light Through the Gate — portraits photograph" loading="lazy">
-          <span class="expand">↗</span>
-        </button>
-        <div class="card-meta"><span>PORTRAITS</span><span>MFN / 21</span></div>
-        <h3>Light Through the Gate</h3>
-        <p>Warm evening light and a glance over the shoulder.</p>
-      </article>
-
-      <article class="work-card portrait" data-category="nature">
-        <button class="photo-button" type="button" aria-label="View Watching the Blue larger" onclick="openLightbox(this)">
-          <img src="images/kite.jpg" alt="Watching the Blue — nature photograph" loading="lazy">
-          <span class="expand">↗</span>
-        </button>
-        <div class="card-meta"><span>NATURE</span><span>MFN / 22</span></div>
-        <h3>Watching the Blue</h3>
-        <p>A black kite on its perch against a clean sky.</p>
-      </article>
-
-      <article class="work-card portrait" data-category="nature">
-        <button class="photo-button" type="button" aria-label="View The Egret larger" onclick="openLightbox(this)">
-          <img src="images/egret.jpg" alt="The Egret — nature photograph" loading="lazy">
-          <span class="expand">↗</span>
-        </button>
-        <div class="card-meta"><span>NATURE</span><span>MFN / 23</span></div>
-        <h3>The Egret</h3>
-        <p>Stillness and soft green behind a white bird.</p>
-      </article>
-
-      <article class="work-card portrait" data-category="nature">
-        <button class="photo-button" type="button" aria-label="View The Darter larger" onclick="openLightbox(this)">
-          <img src="images/darter.jpg" alt="The Darter — nature photograph" loading="lazy">
-          <span class="expand">↗</span>
-        </button>
-        <div class="card-meta"><span>NATURE</span><span>MFN / 24</span></div>
-        <h3>The Darter</h3>
-        <p>A waterbird holding a pose on a rusted rail.</p>
-      </article>
-
-      <article class="work-card portrait" data-category="nature">
-        <button class="photo-button" type="button" aria-label="View A Small Snack larger" onclick="openLightbox(this)">
-          <img src="images/monkey.jpg" alt="A Small Snack — nature photograph" loading="lazy">
-          <span class="expand">↗</span>
-        </button>
-        <div class="card-meta"><span>NATURE</span><span>MFN / 25</span></div>
-        <h3>A Small Snack</h3>
-        <p>A macaque with its orange prize, unbothered.</p>
-      </article>
-
-      <article class="work-card wide" data-category="nature">
-        <button class="photo-button" type="button" aria-label="View Rose, in Green larger" onclick="openLightbox(this)">
-          <img src="images/rose.jpg" alt="Rose, in Green — nature photograph" loading="lazy">
-          <span class="expand">↗</span>
-        </button>
-        <div class="card-meta"><span>NATURE</span><span>MFN / 26</span></div>
-        <h3>Rose, in Green</h3>
-        <p>A single bloom against deep leaf green.</p>
-      </article>
-
-      <article class="work-card wide" data-category="sky">
-        <button class="photo-button" type="button" aria-label="View The Last Gold Hour larger" onclick="openLightbox(this)">
-          <img src="images/last-gold-hour.jpg" alt="The Last Gold Hour — sky & moon photograph" loading="lazy">
-          <span class="expand">↗</span>
-        </button>
-        <div class="card-meta"><span>SKY & MOON</span><span>MFN / 27</span></div>
-        <h3>The Last Gold Hour</h3>
-        <p>Figures in silhouette as the day runs out of light.</p>
-      </article>
-
-      <article class="work-card portrait" data-category="sky">
-        <button class="photo-button" type="button" aria-label="View Four at Dusk larger" onclick="openLightbox(this)">
-          <img src="images/four-at-dusk.jpg" alt="Four at Dusk — sky & moon photograph" loading="lazy">
-          <span class="expand">↗</span>
-        </button>
-        <div class="card-meta"><span>SKY & MOON</span><span>MFN / 28</span></div>
-        <h3>Four at Dusk</h3>
-        <p>Crows lined up against the last of the sun.</p>
-      </article>
-
-      <article class="work-card portrait" data-category="sky">
-        <button class="photo-button" type="button" aria-label="View Red Sun larger" onclick="openLightbox(this)">
-          <img src="images/red-sun.jpg" alt="Red Sun — sky & moon photograph" loading="lazy">
-          <span class="expand">↗</span>
-        </button>
-        <div class="card-meta"><span>SKY & MOON</span><span>MFN / 29</span></div>
-        <h3>Red Sun</h3>
-        <p>The sun, low and dark orange through the haze.</p>
-      </article>
-
-      <article class="work-card wide" data-category="sky">
-        <button class="photo-button" type="button" aria-label="View After the Sun larger" onclick="openLightbox(this)">
-          <img src="images/pink-sky.jpg" alt="After the Sun — sky & moon photograph" loading="lazy">
-          <span class="expand">↗</span>
-        </button>
-        <div class="card-meta"><span>SKY & MOON</span><span>MFN / 30</span></div>
-        <h3>After the Sun</h3>
-        <p>Streaked pink cloud over the rooftops.</p>
-      </article>
-
-      <article class="work-card portrait" data-category="sky">
-        <button class="photo-button" type="button" aria-label="View Full Moon larger" onclick="openLightbox(this)">
-          <img src="images/full-moon.jpg" alt="Full Moon — sky & moon photograph" loading="lazy">
-          <span class="expand">↗</span>
-        </button>
-        <div class="card-meta"><span>SKY & MOON</span><span>MFN / 31</span></div>
-        <h3>Full Moon</h3>
-        <p>The moon, kept simple and sharp.</p>
-      </article>
-
-      <article class="work-card portrait" data-category="sky">
-        <button class="photo-button" type="button" aria-label="View Moon with a Halo larger" onclick="openLightbox(this)">
-          <img src="images/moon-halo.jpg" alt="Moon with a Halo — sky & moon photograph" loading="lazy">
-          <span class="expand">↗</span>
-        </button>
-        <div class="card-meta"><span>SKY & MOON</span><span>MFN / 32</span></div>
-        <h3>Moon with a Halo</h3>
-        <p>A ring of colour around a hazy full moon.</p>
-      </article>
+    </div>
+  
+    <div class="more-frames" id="more-frames">
+      <div class="more-top"><div><div class="eyebrow">More frames</div><h3>Beyond the stage.</h3></div><p>Portraits, palace light, birds, skies and the moon — sorted into groups.</p></div>
+      <div class="more-strip"><button class="more-thumb" type="button" aria-label="Open the full gallery" onclick="openGallery()"><img src="images/palace-light.jpg" alt="Palace Light" loading="lazy"></button><button class="more-thumb" type="button" aria-label="Open the full gallery" onclick="openGallery()"><img src="images/red-wall.jpg" alt="Against the Red Wall" loading="lazy"></button><button class="more-thumb" type="button" aria-label="Open the full gallery" onclick="openGallery()"><img src="images/window-light.jpg" alt="Window Light" loading="lazy"></button><button class="more-thumb" type="button" aria-label="Open the full gallery" onclick="openGallery()"><img src="images/kite.jpg" alt="Watching the Blue" loading="lazy"></button><button class="more-thumb" type="button" aria-label="Open the full gallery" onclick="openGallery()"><img src="images/last-gold-hour.jpg" alt="The Last Gold Hour" loading="lazy"></button><button class="more-thumb" type="button" aria-label="Open the full gallery" onclick="openGallery()"><img src="images/full-moon.jpg" alt="Full Moon" loading="lazy"><span class="more-count">+16<small>more</small></span></button></div>
+      <button class="btn primary more-btn" type="button" onclick="openGallery()">View more <span>↗</span></button>
     </div>
   </div></section>
 
@@ -417,6 +209,16 @@ footer{padding:25px 0;display:flex;justify-content:space-between;gap:20px;color:
   </div></section>
 </main>
 <footer class="wrap"><span>© 2026 Mohamed Fazil N. · Photography</span><span>Made with attention, in Bengaluru. <a href="#top">Back to top ↑</a></span></footer>
+<div class="mg-modal" id="gallery-modal" role="dialog" aria-modal="true" aria-label="Full gallery" hidden>
+  <div class="mg-bar"><div class="mg-bar-in wrap"><div class="mg-title"><div class="eyebrow">The full gallery</div><h2>More frames</h2></div><div class="mg-chips" role="group" aria-label="Jump to a group"><button class="mg-chip" type="button" data-target="mg-portraits">Portraits <span>4</span></button><button class="mg-chip" type="button" data-target="mg-fashion">Fashion <span>3</span></button><button class="mg-chip" type="button" data-target="mg-editorial">Editorial <span>4</span></button><button class="mg-chip" type="button" data-target="mg-nature">Nature <span>5</span></button><button class="mg-chip" type="button" data-target="mg-sky">Sky &amp; moon <span>6</span></button></div><button class="mg-close" type="button" aria-label="Close gallery" onclick="closeGallery()">×</button></div></div>
+  <div class="mg-body wrap" id="mg-body">
+<section class="mg-group" id="mg-portraits"><div class="mg-head"><h3>Portraits</h3><span>04 frames</span></div><div class="mg-grid"><button class="mg-item" type="button" aria-label="View Against the Red Wall larger" onclick="openLightbox(this)"><img src="images/red-wall.jpg" alt="Against the Red Wall — portraits photograph" loading="lazy"><span class="mg-cap">Against the Red Wall</span></button><button class="mg-item" type="button" aria-label="View Warm Wall, Steady Gaze larger" onclick="openLightbox(this)"><img src="images/warm-wall.jpg" alt="Warm Wall, Steady Gaze — portraits photograph" loading="lazy"><span class="mg-cap">Warm Wall, Steady Gaze</span></button><button class="mg-item" type="button" aria-label="View Blue Window, Red Wall larger" onclick="openLightbox(this)"><img src="images/blue-window.jpg" alt="Blue Window, Red Wall — portraits photograph" loading="lazy"><span class="mg-cap">Blue Window, Red Wall</span></button><button class="mg-item" type="button" aria-label="View Light Through the Gate larger" onclick="openLightbox(this)"><img src="images/iron-gate.jpg" alt="Light Through the Gate — portraits photograph" loading="lazy"><span class="mg-cap">Light Through the Gate</span></button></div></section>
+<section class="mg-group" id="mg-fashion"><div class="mg-head"><h3>Fashion</h3><span>03 frames</span></div><div class="mg-grid"><button class="mg-item wide" type="button" aria-label="View Palace Light larger" onclick="openLightbox(this)"><img src="images/palace-light.jpg" alt="Palace Light — fashion photograph" loading="lazy"><span class="mg-cap">Palace Light</span></button><button class="mg-item" type="button" aria-label="View Beside the Pillar larger" onclick="openLightbox(this)"><img src="images/beside-the-pillar.jpg" alt="Beside the Pillar — fashion photograph" loading="lazy"><span class="mg-cap">Beside the Pillar</span></button><button class="mg-item wide" type="button" aria-label="View Garden Bench larger" onclick="openLightbox(this)"><img src="images/garden-bench.jpg" alt="Garden Bench — fashion photograph" loading="lazy"><span class="mg-cap">Garden Bench</span></button></div></section>
+<section class="mg-group" id="mg-editorial"><div class="mg-head"><h3>Editorial</h3><span>04 frames</span></div><div class="mg-grid"><button class="mg-item wide" type="button" aria-label="View Gold on Old Stone larger" onclick="openLightbox(this)"><img src="images/gold-on-old-stone.jpg" alt="Gold on Old Stone — editorial photograph" loading="lazy"><span class="mg-cap">Gold on Old Stone</span></button><button class="mg-item wide" type="button" aria-label="View Window Light larger" onclick="openLightbox(this)"><img src="images/window-light.jpg" alt="Window Light — editorial photograph" loading="lazy"><span class="mg-cap">Window Light</span></button><button class="mg-item" type="button" aria-label="View The Doorway larger" onclick="openLightbox(this)"><img src="images/the-doorway.jpg" alt="The Doorway — editorial photograph" loading="lazy"><span class="mg-cap">The Doorway</span></button><button class="mg-item wide" type="button" aria-label="View Rows of Coracles larger" onclick="openLightbox(this)"><img src="images/coracle-baskets.jpg" alt="Rows of Coracles — editorial photograph" loading="lazy"><span class="mg-cap">Rows of Coracles</span></button></div></section>
+<section class="mg-group" id="mg-nature"><div class="mg-head"><h3>Nature</h3><span>05 frames</span></div><div class="mg-grid"><button class="mg-item" type="button" aria-label="View Watching the Blue larger" onclick="openLightbox(this)"><img src="images/kite.jpg" alt="Watching the Blue — nature photograph" loading="lazy"><span class="mg-cap">Watching the Blue</span></button><button class="mg-item" type="button" aria-label="View The Egret larger" onclick="openLightbox(this)"><img src="images/egret.jpg" alt="The Egret — nature photograph" loading="lazy"><span class="mg-cap">The Egret</span></button><button class="mg-item" type="button" aria-label="View The Darter larger" onclick="openLightbox(this)"><img src="images/darter.jpg" alt="The Darter — nature photograph" loading="lazy"><span class="mg-cap">The Darter</span></button><button class="mg-item" type="button" aria-label="View A Small Snack larger" onclick="openLightbox(this)"><img src="images/monkey.jpg" alt="A Small Snack — nature photograph" loading="lazy"><span class="mg-cap">A Small Snack</span></button><button class="mg-item wide" type="button" aria-label="View Rose, in Green larger" onclick="openLightbox(this)"><img src="images/rose.jpg" alt="Rose, in Green — nature photograph" loading="lazy"><span class="mg-cap">Rose, in Green</span></button></div></section>
+<section class="mg-group" id="mg-sky"><div class="mg-head"><h3>Sky &amp; moon</h3><span>06 frames</span></div><div class="mg-grid"><button class="mg-item wide" type="button" aria-label="View The Last Gold Hour larger" onclick="openLightbox(this)"><img src="images/last-gold-hour.jpg" alt="The Last Gold Hour — sky & moon photograph" loading="lazy"><span class="mg-cap">The Last Gold Hour</span></button><button class="mg-item" type="button" aria-label="View Four at Dusk larger" onclick="openLightbox(this)"><img src="images/four-at-dusk.jpg" alt="Four at Dusk — sky & moon photograph" loading="lazy"><span class="mg-cap">Four at Dusk</span></button><button class="mg-item" type="button" aria-label="View Red Sun larger" onclick="openLightbox(this)"><img src="images/red-sun.jpg" alt="Red Sun — sky & moon photograph" loading="lazy"><span class="mg-cap">Red Sun</span></button><button class="mg-item wide" type="button" aria-label="View After the Sun larger" onclick="openLightbox(this)"><img src="images/pink-sky.jpg" alt="After the Sun — sky & moon photograph" loading="lazy"><span class="mg-cap">After the Sun</span></button><button class="mg-item" type="button" aria-label="View Full Moon larger" onclick="openLightbox(this)"><img src="images/full-moon.jpg" alt="Full Moon — sky & moon photograph" loading="lazy"><span class="mg-cap">Full Moon</span></button><button class="mg-item" type="button" aria-label="View Moon with a Halo larger" onclick="openLightbox(this)"><img src="images/moon-halo.jpg" alt="Moon with a Halo — sky & moon photograph" loading="lazy"><span class="mg-cap">Moon with a Halo</span></button></div></section>
+  </div>
+</div>
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Expanded photograph" onclick="if(event.target===this)closeLightbox()"><button class="close-lightbox" type="button" aria-label="Close image" onclick="closeLightbox()">×</button><img id="lightbox-img" alt=""></div>
 <script>
 document.querySelectorAll('.filter').forEach(button => button.addEventListener('click', () => {
@@ -436,9 +238,38 @@ function openLightbox(button) {
 }
 function closeLightbox() {
   document.getElementById('lightbox').classList.remove('open');
-  document.body.style.overflow = '';
+  document.body.style.overflow = galleryOpen() ? 'hidden' : '';
 }
-document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+function galleryOpen() { return !document.getElementById('gallery-modal').hidden; }
+let galleryOpener = null;
+function openGallery() {
+  const m = document.getElementById('gallery-modal');
+  galleryOpener = document.activeElement;
+  m.hidden = false; m.scrollTop = 0; document.body.style.overflow = 'hidden';
+  m.querySelector('.mg-close').focus();
+}
+function closeGallery() {
+  document.getElementById('gallery-modal').hidden = true;
+  document.body.style.overflow = '';
+  if (galleryOpener && galleryOpener.focus) galleryOpener.focus();
+}
+document.querySelectorAll('.mg-chip').forEach(chip => chip.addEventListener('click', () => {
+  const t = document.getElementById(chip.dataset.target);
+  if (t) t.scrollIntoView({behavior: 'smooth', block: 'start'});
+}));
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    if (document.getElementById('lightbox').classList.contains('open')) closeLightbox();
+    else if (galleryOpen()) closeGallery();
+  }
+  if (e.key === 'Tab' && galleryOpen() && !document.getElementById('lightbox').classList.contains('open')) {
+    const f = [...document.querySelectorAll('#gallery-modal button')].filter(b => b.offsetParent !== null);
+    if (!f.length) return;
+    const first = f[0], last = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  }
+});
 </script>
 </body>
 </html>
