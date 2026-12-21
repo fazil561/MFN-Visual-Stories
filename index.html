@@ -66,7 +66,7 @@ footer{padding:25px 0;display:flex;justify-content:space-between;gap:20px;color:
       <p>I’m Mohamed Fazil N. I photograph the energy of a room, the character of a person, and the little details that turn a moment into a memory.</p>
       <div class="actions"><a class="btn primary" href="#contact">Book a shoot <span>↗</span></a><a class="btn" href="#work">Explore selected work <span>↓</span></a></div>
     </div>
-    <div class="hero-image"><img src="images/hero.jpg" alt="A lively group performance photographed on stage"><div class="image-note">Selected moments · 2026</div></div>
+    <div class="hero-image"><img src="images/hero.jpg" alt="A lively group performance photographed on stage" style="object-position:42% center"><div class="image-note">Selected moments · 2026</div></div>
   </section>
   <div class="ticker">Portraits <span>✳</span> Events <span>✳</span> Fashion <span>✳</span> Campus life <span>✳</span> Visual storytelling <span>✳</span> Portraits</div>
 
@@ -86,24 +86,34 @@ footer{padding:25px 0;display:flex;justify-content:space-between;gap:20px;color:
         <p>A quiet, curious look from an old stone alcove.</p>
       </article>
 
+      <article class="work-card portrait" data-category="weddings">
+        <button class="photo-button" type="button" aria-label="View Behind the Garlands larger" onclick="openLightbox(this)">
+          <img src="images/wedding-garlands.jpg" alt="Behind the Garlands — a smiling bride peeking through jasmine and rose garlands as a relative arranges her veil" style="object-position:center 55%">
+          <span class="expand">↗</span>
+        </button>
+        <div class="card-meta"><span>WEDDINGS</span><span>MFN / 02</span></div>
+        <h3>Behind the Garlands</h3>
+        <p>A shy, happy moment between the flowers.</p>
+      </article>
+
+      <article class="work-card portrait" data-category="events">
+        <button class="photo-button" type="button" aria-label="View In the Glow larger" onclick="openLightbox(this)">
+          <img src="images/event-in-the-glow.jpg" alt="In the Glow — a singer in red satin mid-song against a wall of glowing tinsel lights" style="object-position:center 35%">
+          <span class="expand">↗</span>
+        </button>
+        <div class="card-meta"><span>EVENTS</span><span>MFN / 03</span></div>
+        <h3>In the Glow</h3>
+        <p>A bright voice against a wall of tinsel light.</p>
+      </article>
+
       <article class="work-card wide" data-category="events">
         <button class="photo-button" type="button" aria-label="View The Stage, Alive larger" onclick="openLightbox(this)">
           <img src="images/hero.jpg" alt="The Stage, Alive — events photograph" loading="lazy">
           <span class="expand">↗</span>
         </button>
-        <div class="card-meta"><span>EVENTS</span><span>MFN / 02</span></div>
+        <div class="card-meta"><span>EVENTS</span><span>MFN / 04</span></div>
         <h3>The Stage, Alive</h3>
         <p>A frame from a night full of movement, colour, and celebration.</p>
-      </article>
-
-      <article class="work-card wide" data-category="events">
-        <button class="photo-button" type="button" aria-label="View Between the Beats larger" onclick="openLightbox(this)">
-          <img src="images/event-02.jpg" alt="Between the Beats — events photograph" loading="lazy">
-          <span class="expand">↗</span>
-        </button>
-        <div class="card-meta"><span>EVENTS</span><span>MFN / 03</span></div>
-        <h3>Between the Beats</h3>
-        <p>Unscripted energy, caught in the middle of the moment.</p>
       </article>
 
       <article class="work-card portrait" data-category="editorial">
@@ -111,9 +121,19 @@ footer{padding:25px 0;display:flex;justify-content:space-between;gap:20px;color:
           <img src="images/event-03.jpg" alt="A Little Theatre of Shadows — editorial photograph" loading="lazy">
           <span class="expand">↗</span>
         </button>
-        <div class="card-meta"><span>EDITORIAL</span><span>MFN / 04</span></div>
+        <div class="card-meta"><span>EDITORIAL</span><span>MFN / 05</span></div>
         <h3>A Little Theatre of Shadows</h3>
         <p>Character, costume, and theatrical light.</p>
+      </article>
+
+      <article class="work-card portrait" data-category="events">
+        <button class="photo-button" type="button" aria-label="View Red Guitar larger" onclick="openLightbox(this)">
+          <img src="images/starlight-red-guitar.jpg" alt="Red Guitar — a young guitarist in a red shirt looking off stage during a live campus performance" style="object-position:center 40%">
+          <span class="expand">↗</span>
+        </button>
+        <div class="card-meta"><span>EVENTS</span><span>MFN / 06</span></div>
+        <h3>Red Guitar</h3>
+        <p>Lost in the music, eyes on the next cue.</p>
       </article>
 
       <article class="work-card portrait" data-category="fashion">
@@ -121,7 +141,7 @@ footer{padding:25px 0;display:flex;justify-content:space-between;gap:20px;color:
           <img src="images/event-04.jpg" alt="In Violet Light — fashion photograph" loading="lazy">
           <span class="expand">↗</span>
         </button>
-        <div class="card-meta"><span>FASHION</span><span>MFN / 05</span></div>
+        <div class="card-meta"><span>FASHION</span><span>MFN / 07</span></div>
         <h3>In Violet Light</h3>
         <p>Stage fashion shaped by colour and presence.</p>
       </article>
@@ -131,9 +151,19 @@ footer{padding:25px 0;display:flex;justify-content:space-between;gap:20px;color:
           <img src="images/event-05.jpg" alt="Gold Against the Spotlight — fashion photograph" loading="lazy">
           <span class="expand">↗</span>
         </button>
-        <div class="card-meta"><span>FASHION</span><span>MFN / 06</span></div>
+        <div class="card-meta"><span>FASHION</span><span>MFN / 08</span></div>
         <h3>Gold Against the Spotlight</h3>
         <p>A second look at performance, styling, and warm stage tones.</p>
+      </article>
+
+      <article class="work-card wide" data-category="events">
+        <button class="photo-button" type="button" aria-label="View Between the Beats larger" onclick="openLightbox(this)">
+          <img src="images/event-02.jpg" alt="Between the Beats — events photograph" loading="lazy">
+          <span class="expand">↗</span>
+        </button>
+        <div class="card-meta"><span>EVENTS</span><span>MFN / 09</span></div>
+        <h3>Between the Beats</h3>
+        <p>Unscripted energy, caught in the middle of the moment.</p>
       </article>
 
       <article class="work-card portrait" data-category="portraits">
@@ -141,7 +171,7 @@ footer{padding:25px 0;display:flex;justify-content:space-between;gap:20px;color:
           <img src="images/event-08.jpg" alt="A Study in Warm Light — portraits photograph" loading="lazy">
           <span class="expand">↗</span>
         </button>
-        <div class="card-meta"><span>PORTRAITS</span><span>MFN / 07</span></div>
+        <div class="card-meta"><span>PORTRAITS</span><span>MFN / 10</span></div>
         <h3>A Study in Warm Light</h3>
         <p>A low-key portrait where shadow becomes part of the story.</p>
       </article>
@@ -151,19 +181,9 @@ footer{padding:25px 0;display:flex;justify-content:space-between;gap:20px;color:
           <img src="images/event-06.jpg" alt="The People Behind the Event — events photograph" loading="lazy">
           <span class="expand">↗</span>
         </button>
-        <div class="card-meta"><span>EVENTS</span><span>MFN / 08</span></div>
+        <div class="card-meta"><span>EVENTS</span><span>MFN / 11</span></div>
         <h3>The People Behind the Event</h3>
         <p>A collective portrait celebrating the people who made it happen.</p>
-      </article>
-
-      <article class="work-card portrait" data-category="weddings">
-        <button class="photo-button" type="button" aria-label="View Behind the Garlands larger" onclick="openLightbox(this)">
-          <img src="images/wedding-garlands.jpg" alt="Behind the Garlands — a smiling bride peeking through jasmine and rose garlands as a relative arranges her veil" style="object-position:center 55%">
-          <span class="expand">↗</span>
-        </button>
-        <div class="card-meta"><span>WEDDINGS</span><span>MFN / 09</span></div>
-        <h3>Behind the Garlands</h3>
-        <p>A shy, happy moment between the flowers.</p>
       </article>
 
       <article class="work-card portrait" data-category="portraits">
@@ -171,29 +191,9 @@ footer{padding:25px 0;display:flex;justify-content:space-between;gap:20px;color:
           <img src="images/event-09.jpg" alt="A Gesture in Pink — portraits photograph" loading="lazy">
           <span class="expand">↗</span>
         </button>
-        <div class="card-meta"><span>PORTRAITS</span><span>MFN / 10</span></div>
+        <div class="card-meta"><span>PORTRAITS</span><span>MFN / 12</span></div>
         <h3>A Gesture in Pink</h3>
         <p>Movement and expression in a simple, candid portrait.</p>
-      </article>
-
-      <article class="work-card portrait" data-category="events">
-        <button class="photo-button" type="button" aria-label="View Red Guitar larger" onclick="openLightbox(this)">
-          <img src="images/starlight-red-guitar.jpg" alt="Red Guitar — a young guitarist in a red shirt looking off stage during a live campus performance" style="object-position:center 40%">
-          <span class="expand">↗</span>
-        </button>
-        <div class="card-meta"><span>EVENTS</span><span>MFN / 11</span></div>
-        <h3>Red Guitar</h3>
-        <p>Lost in the music, eyes on the next cue.</p>
-      </article>
-
-      <article class="work-card portrait" data-category="events">
-        <button class="photo-button" type="button" aria-label="View In the Glow larger" onclick="openLightbox(this)">
-          <img src="images/event-in-the-glow.jpg" alt="In the Glow — a singer in red satin mid-song against a wall of glowing tinsel lights" style="object-position:center 35%">
-          <span class="expand">↗</span>
-        </button>
-        <div class="card-meta"><span>EVENTS</span><span>MFN / 12</span></div>
-        <h3>In the Glow</h3>
-        <p>A bright voice against a wall of tinsel light.</p>
       </article>
     </div>
   
