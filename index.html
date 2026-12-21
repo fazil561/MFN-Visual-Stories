@@ -76,14 +76,14 @@ footer{padding:25px 0;display:flex;justify-content:space-between;gap:20px;color:
       <button class="filter active" data-filter="all">All work</button><button class="filter" data-filter="events">Events</button><button class="filter" data-filter="weddings">Weddings</button><button class="filter" data-filter="portraits">Portraits</button><button class="filter" data-filter="fashion">Fashion</button><button class="filter" data-filter="editorial">Editorial</button>
     </div>
     <div class="gallery">
-      <article class="work-card portrait" data-category="portraits">
-        <button class="photo-button" type="button" aria-label="View Chin in Hand larger" onclick="openLightbox(this)">
-          <img src="images/chin-in-hand.jpg" alt="Chin in Hand — portrait of a woman in a green and gold saree resting her cheek on her hand in an old stone alcove" style="object-position:center 38%">
+      <article class="work-card portrait" data-category="events">
+        <button class="photo-button" type="button" aria-label="View In the Glow larger" onclick="openLightbox(this)">
+          <img src="images/event-in-the-glow.jpg" alt="In the Glow — a singer in red satin mid-song against a wall of glowing tinsel lights" style="object-position:center 35%">
           <span class="expand">↗</span>
         </button>
-        <div class="card-meta"><span>PORTRAITS</span><span>MFN / 01</span></div>
-        <h3>Chin in Hand</h3>
-        <p>A quiet, curious look from an old stone alcove.</p>
+        <div class="card-meta"><span>EVENTS</span><span>MFN / 01</span></div>
+        <h3>In the Glow</h3>
+        <p>A bright voice against a wall of tinsel light.</p>
       </article>
 
       <article class="work-card portrait" data-category="weddings">
@@ -96,14 +96,14 @@ footer{padding:25px 0;display:flex;justify-content:space-between;gap:20px;color:
         <p>A shy, happy moment between the flowers.</p>
       </article>
 
-      <article class="work-card portrait" data-category="events">
-        <button class="photo-button" type="button" aria-label="View In the Glow larger" onclick="openLightbox(this)">
-          <img src="images/event-in-the-glow.jpg" alt="In the Glow — a singer in red satin mid-song against a wall of glowing tinsel lights" style="object-position:center 35%">
+      <article class="work-card portrait" data-category="portraits">
+        <button class="photo-button" type="button" aria-label="View Chin in Hand larger" onclick="openLightbox(this)">
+          <img src="images/chin-in-hand.jpg" alt="Chin in Hand — portrait of a woman in a green and gold saree resting her cheek on her hand in an old stone alcove" style="object-position:center 38%">
           <span class="expand">↗</span>
         </button>
-        <div class="card-meta"><span>EVENTS</span><span>MFN / 03</span></div>
-        <h3>In the Glow</h3>
-        <p>A bright voice against a wall of tinsel light.</p>
+        <div class="card-meta"><span>PORTRAITS</span><span>MFN / 03</span></div>
+        <h3>Chin in Hand</h3>
+        <p>A quiet, curious look from an old stone alcove.</p>
       </article>
 
       <article class="work-card wide" data-category="events">
@@ -116,22 +116,12 @@ footer{padding:25px 0;display:flex;justify-content:space-between;gap:20px;color:
         <p>A frame from a night full of movement, colour, and celebration.</p>
       </article>
 
-      <article class="work-card portrait" data-category="editorial">
-        <button class="photo-button" type="button" aria-label="View A Little Theatre of Shadows larger" onclick="openLightbox(this)">
-          <img src="images/event-03.jpg" alt="A Little Theatre of Shadows — editorial photograph" loading="lazy">
-          <span class="expand">↗</span>
-        </button>
-        <div class="card-meta"><span>EDITORIAL</span><span>MFN / 05</span></div>
-        <h3>A Little Theatre of Shadows</h3>
-        <p>Character, costume, and theatrical light.</p>
-      </article>
-
       <article class="work-card portrait" data-category="events">
         <button class="photo-button" type="button" aria-label="View Red Guitar larger" onclick="openLightbox(this)">
           <img src="images/starlight-red-guitar.jpg" alt="Red Guitar — a young guitarist in a red shirt looking off stage during a live campus performance" style="object-position:center 40%">
           <span class="expand">↗</span>
         </button>
-        <div class="card-meta"><span>EVENTS</span><span>MFN / 06</span></div>
+        <div class="card-meta"><span>EVENTS</span><span>MFN / 05</span></div>
         <h3>Red Guitar</h3>
         <p>Lost in the music, eyes on the next cue.</p>
       </article>
@@ -141,7 +131,7 @@ footer{padding:25px 0;display:flex;justify-content:space-between;gap:20px;color:
           <img src="images/event-04.jpg" alt="In Violet Light — fashion photograph" loading="lazy">
           <span class="expand">↗</span>
         </button>
-        <div class="card-meta"><span>FASHION</span><span>MFN / 07</span></div>
+        <div class="card-meta"><span>FASHION</span><span>MFN / 06</span></div>
         <h3>In Violet Light</h3>
         <p>Stage fashion shaped by colour and presence.</p>
       </article>
@@ -151,9 +141,19 @@ footer{padding:25px 0;display:flex;justify-content:space-between;gap:20px;color:
           <img src="images/event-05.jpg" alt="Gold Against the Spotlight — fashion photograph" loading="lazy">
           <span class="expand">↗</span>
         </button>
-        <div class="card-meta"><span>FASHION</span><span>MFN / 08</span></div>
+        <div class="card-meta"><span>FASHION</span><span>MFN / 07</span></div>
         <h3>Gold Against the Spotlight</h3>
         <p>A second look at performance, styling, and warm stage tones.</p>
+      </article>
+
+      <article class="work-card portrait" data-category="editorial">
+        <button class="photo-button" type="button" aria-label="View A Little Theatre of Shadows larger" onclick="openLightbox(this)">
+          <img src="images/event-03.jpg" alt="A Little Theatre of Shadows — editorial photograph" loading="lazy">
+          <span class="expand">↗</span>
+        </button>
+        <div class="card-meta"><span>EDITORIAL</span><span>MFN / 08</span></div>
+        <h3>A Little Theatre of Shadows</h3>
+        <p>Character, costume, and theatrical light.</p>
       </article>
 
       <article class="work-card wide" data-category="events">
